@@ -1,0 +1,33 @@
+# 🎮 GALA BIRR
+
+**Ethiopia's #1 Gaming Platform**
+
+## Features
+- ✅ User Registration with OTP
+- ✅ Login with Phone & Password
+- ✅ Multiple Games (Target Blitz, Quiz, Memory)
+- ✅ Deposit via Chapa / Telebirr / CBE
+- ✅ Withdraw to CBE / Telebirr
+- ✅ Transaction History
+- ✅ Profile Management
+- ✅ Beautiful UI with Logo Animation
+
+## Tech Stack
+- Node.js + Express (Backend)
+- MongoDB Atlas (Database)
+- HTML/CSS/JS (Frontend)
+
+## How to Run
+1. Clone this repository
+2. Run `npm install`
+3. Add MongoDB connection string to `.env`
+4. Run `node server.js`
+
+## Contact
+- Website: www.galabirr.com
+- Phone: +251950911459
+- Email: galabirr77@gmail.com
+
+---
+
+© 2025 Gala Birr. All rights reserved.
